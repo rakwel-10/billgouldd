@@ -286,3 +286,18 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .figures dd { margin: 6px 0 0; color: var(--text-2); font-size: 16px; max-width: 14em; }
 @media (max-width: 820px) { .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; } }
 .nowrap { white-space: nowrap; }
+
+/* Sheep skin or rhino hide */
+.hide-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 72px; align-items: center; }
+.hide-copy h2 { margin-bottom: 28px; }
+.hide-copy > p { font-size: 20px; max-width: 32em; margin-bottom: 16px; }
+.hide-quote { margin: 40px 0 0; padding: 4px 0 4px 28px; border-left: 6px solid var(--brass); }
+.hide-quote p { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(34px, 3.6vw, 52px); line-height: .98; }
+.hide-quote footer { margin-top: 12px; font-size: 16px; color: var(--ink-2); }
+.hide-photo { margin: 0; max-width: 440px; justify-self: end; width: 100%; }
+.hide-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; box-shadow: 14px 14px 0 var(--brass); }
+.hide-photo figcaption { margin-top: 22px; font-size: 14px; color: var(--ink-2); }
+@media (max-width: 860px) {
+  .hide-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hide-photo { justify-self: start; max-width: 360px; }
+}
