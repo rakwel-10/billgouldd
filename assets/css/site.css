@@ -250,10 +250,10 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .vault-hero .site-header { width: 100%; }
 .vault-hero .btn-plain { background: rgba(30, 31, 27, .7); }
 .hero-inner { flex: 1; display: flex; align-items: center; width: 100%; padding-block: 8px 72px; }
-.vault-hero .hero-copy { max-width: 600px; gap: 20px; }
-@media (max-width: 1500px) { .vault-hero .hero-copy { max-width: 560px; } }
+.vault-hero .hero-copy { max-width: 680px; gap: 20px; }
+@media (max-width: 1500px) { .vault-hero .hero-copy { max-width: 590px; } }
 .hero-lead { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 2.6vw, 34px); letter-spacing: .02em; color: var(--brass); line-height: 1; }
-.vault-hero h1 { font-size: clamp(50px, 4.9vw, 76px); line-height: .92; }
+.vault-hero h1 { font-size: clamp(50px, 4.6vw, 76px); line-height: .92; }
 .vault-hero h1 span { display: block; }
 .hero-sub { font-size: clamp(19px, 1.6vw, 21px); line-height: 1.5; color: var(--text-2); max-width: 30em; }
 .hero-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; padding: 16px; background: rgba(42, 43, 38, .9); border: 1px solid var(--line); border-radius: 6px; }
@@ -285,3 +285,4 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .figures dt { font-family: var(--display); font-weight: 900; font-size: clamp(56px, 7vw, 96px); line-height: 1; color: var(--bone); }
 .figures dd { margin: 6px 0 0; color: var(--text-2); font-size: 16px; max-width: 14em; }
 @media (max-width: 820px) { .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; } }
+.nowrap { white-space: nowrap; }
