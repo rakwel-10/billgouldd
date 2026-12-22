@@ -286,6 +286,7 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .figures dd { margin: 6px 0 0; color: var(--text-2); font-size: 16px; max-width: 14em; }
 @media (max-width: 820px) { .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; } }
 .nowrap { white-space: nowrap; }
+.h1-gold { color: var(--brass-hi); }
 
 /* Sheep skin or rhino hide */
 .hide-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 72px; align-items: center; }
