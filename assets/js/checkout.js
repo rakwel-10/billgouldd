@@ -18,6 +18,9 @@ document.addEventListener('DOMContentLoaded', function () {
   document.getElementById('pay').addEventListener('submit', function (e) {
     e.preventDefault();
     var r = document.querySelector('input[name="offer"]:checked');
-    location.href = 'library.html?member=' + (r ? r.value : 'series');
+    var offer = r ? r.value : 'series';
+    var next = new URLSearchParams(location.search).get('next');
+    if (next && /^course\.html/.test(next)) location.href = next + (next.indexOf('?') < 0 ? '?' : '&') + 'member=' + offer;
+    else location.href = 'library.html?member=' + offer;
   });
 });

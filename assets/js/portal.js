@@ -65,7 +65,9 @@
 
   function course() {
     var id = q.get('course') || 'start';
-    if (!COURSES[id] || OWNS[member].indexOf(id) < 0 || COURSES[id].soon) { location.replace('library.html'); return; }
+    if (!COURSES[id] || COURSES[id].soon) { location.replace('library.html'); return; }
+    // Logged in but this course isn't in their offer yet: send them to buy it, then straight back here.
+    if (OWNS[member].indexOf(id) < 0) { location.replace('checkout.html?offer=series&next=' + encodeURIComponent('course.html' + location.search.replace(/([?&])member=[^&]*&?/, '$1'))); return; }
     var c = COURSES[id], list = c.lessons;
     var pos = Math.min(Math.max(parseInt(q.get('lesson') || '1', 10) - 1, 0), list.length - 1);
     var L = LESSONS[list[pos]], num = list[pos] + 1, finished = done(id);
