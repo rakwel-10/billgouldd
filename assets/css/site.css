@@ -301,3 +301,26 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
   .hide-grid { grid-template-columns: 1fr; gap: 48px; }
   .hide-photo { justify-self: start; max-width: 360px; }
 }
+
+/* Seminar wall */
+.seminar-wall { border-top: 1px solid var(--line); }
+.sw-batch { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
+.sw-batch[hidden], .sw-gate[hidden], .sw-more[hidden] { display: none; }
+.sw-batch li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "col len" "title title"; gap: 4px 12px; align-items: baseline; padding: 18px 0 20px; border-top: 1px solid var(--line); outline: none; }
+.sw-col { grid-area: col; font-size: 14px; color: var(--brass); }
+.sw-len { grid-area: len; font-size: 14px; color: var(--text-3); display: inline-flex; gap: 6px; align-items: center; }
+.sw-title { grid-area: title; font-size: 19px; font-weight: 600; line-height: 1.3; }
+.sw-gate { position: relative; }
+.sw-batch.is-blurred { filter: blur(5px); opacity: .55; user-select: none; pointer-events: none; }
+.sw-gate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30, 31, 27, .2) 0%, var(--ground) 92%); pointer-events: none; }
+.sw-cta { position: absolute; z-index: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(620px, 100%); background: var(--panel); border: 2px solid var(--brass); border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.sw-cta h3 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(30px, 3vw, 40px); line-height: 1; }
+.sw-cta > p { color: var(--text-2); }
+.sw-cta .hero-form { padding: 0; background: none; border: 0; }
+.sw-more { display: block; margin: 40px auto 0; }
+@media (max-width: 960px) { .sw-batch { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .sw-batch { grid-template-columns: 1fr; }
+  .sw-gate { min-height: 560px; }
+  .sw-cta { padding: 22px; }
+}
