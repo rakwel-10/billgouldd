@@ -253,7 +253,7 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .vault-hero .hero-copy { max-width: 680px; gap: 20px; }
 @media (max-width: 1500px) { .vault-hero .hero-copy { max-width: 590px; } }
 .hero-lead { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 2.6vw, 34px); letter-spacing: .02em; color: var(--brass); line-height: 1; }
-.vault-hero h1 { font-size: clamp(50px, 4.6vw, 76px); line-height: .92; }
+.vault-hero h1 { font-size: clamp(54px, 6vw, 100px); line-height: .9; }
 .vault-hero h1 span { display: block; }
 .hero-sub { font-size: clamp(19px, 1.6vw, 21px); line-height: 1.5; color: var(--text-2); max-width: 30em; }
 .hero-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; padding: 16px; background: rgba(42, 43, 38, .9); border: 1px solid var(--line); border-radius: 6px; }
