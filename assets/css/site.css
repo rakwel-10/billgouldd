@@ -213,3 +213,27 @@ p { margin: 0; }
 /* Phone: lesson video before the lesson list; smaller rhino */
 @media (max-width: 900px) { .course-main { order: -1; } }
 @media (max-width: 600px) { .hero figure { max-width: 260px; margin-inline: auto !important; } }
+
+/* Member portal (mirrors GoHighLevel Memberships) */
+.mockbar { background: var(--brass); color: #1E1F1B; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 8px 28px; font-size: 14px; }
+.mockbar button { font: inherit; font-weight: 600; padding: 4px 12px; border-radius: 3px; border: 1px solid #1E1F1B; background: transparent; color: #1E1F1B; cursor: pointer; }
+.mockbar button[aria-pressed="true"] { background: #1E1F1B; color: var(--brass-hi); }
+.mockbar button:focus-visible { outline: 2px solid #1E1F1B; outline-offset: 2px; }
+.library-main { max-width: 1120px; margin: 0 auto; padding: 40px 28px 72px; }
+.library-main h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1; margin-bottom: 6px; }
+.library { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin: 32px 0 8px; }
+.course-card { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; text-decoration: none; color: var(--bone); }
+a.course-card:hover { border-color: var(--brass); color: var(--bone); }
+.course-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.course-card.is-soon img { filter: grayscale(1) brightness(.6); }
+.cc-body { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px 20px; }
+.cc-body strong { font-size: 20px; font-weight: 600; line-height: 1.25; }
+.cc-body .muted { font-size: 15px; }
+.cc-body .small { font-size: 13px; }
+.cc-body .progress { margin: 4px 0 0; }
+.tag { align-self: flex-start; font-size: 13px; padding: 2px 10px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--text-2); }
+.course-side .back { display: inline-block; font-size: 14px; color: var(--text-2); margin-bottom: 16px; }
+.player-note { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 14px 18px; background: rgba(20, 20, 17, .85); font-size: 15px; color: var(--bone); }
+.upsell-list { margin: 10px 0 12px; padding-left: 26px; font-size: 16px; color: var(--text-2); }
+.upsell-list li { margin: 2px 0; }
+.next-up[hidden], .library-main [hidden] { display: none; }

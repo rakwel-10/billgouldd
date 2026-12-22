@@ -3,64 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lesson 1: We Control Our Destiny | Bill Gouldd</title>
+<title>Lesson | Bill Gouldd</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/portal.js"></script>
 </head>
 <body style="font-size: 17px">
 <a class="skip-link" href="#main">Skip to the lesson</a>
 <header class="app-header">
-  <a class="wordmark" href="index.html">BILL GOULDD</a>
+  <a class="wordmark" href="library.html">BILL GOULDD</a>
   <nav class="site-nav" aria-label="Member">
-    <a href="course.html" aria-current="page">My courses</a>
-    <a href="checkout.html">Unlock more</a>
+    <a href="library.html">My courses</a>
     <span class="avatar" role="img" aria-label="Signed in">JD</span>
   </nav>
 </header>
 
 <div class="course">
   <aside class="course-side" aria-label="Lessons">
-    <h2>Being On a Mission for Success</h2>
-    <p class="muted" style="font-size: 14px">1 of 7 lessons open to you</p>
-    <div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="7" aria-label="Lessons open"><span style="width: 14%"></span></div>
-    <ol class="lesson-nav">
-      <li><a href="course.html" aria-current="page"><span class="n">1</span><span class="t">We Control Our Destiny<small>5:33 · Playing</small></span></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">2</span><span class="t">Other People’s Opinions, Efforts, Money and Ideas<small>8:15 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">3</span><span class="t">Lottery, Hobby, Job, Career or Mission<small>7:07 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">4</span><span class="t">The Hobby Mentality<small>5:38 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">5</span><span class="t">What Would You Wear on a Mission<small>9:10 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">6</span><span class="t">Sacrifice and the Enemy Inside You<small>7:25 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-      <li><a href="checkout.html?offer=series"><span class="n">7</span><span class="t">A Home for the Warrior<small>6:37 · Locked</small></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9A493" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a></li>
-    </ol>
+    <a class="back" href="library.html">All my courses</a>
+    <h2 id="c-title">Course</h2>
+    <p class="muted" style="font-size: 14px" id="c-pct">0% complete</p>
+    <div class="progress" aria-hidden="true"><span id="c-bar" style="width: 0"></span></div>
+    <ol class="lesson-nav" id="c-nav"></ol>
   </aside>
 
   <main id="main" class="course-main">
-    <div class="player">
-      <img src="assets/img/lesson-1-poster.jpg" width="1280" height="720" alt="Lesson 1 video: Bill Gouldd on stage">
-      <button class="play" type="button" aria-label="Play lesson 1"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 L20 12 L7 20 Z" fill="#1E1F1B"/></svg></button>
-    </div>
+    <div class="player" id="c-player"></div>
 
     <div class="lesson-head">
       <div>
-        <p class="kicker" style="font-size: 15px">Lesson 1 of 7 · Free</p>
-        <h1>We Control Our Destiny</h1>
-        <p class="lede">Kids take risks and adults stop. Bill on why it’s easier to get wealthy than to work for a living, why change takes time, and why training is what makes the difference.</p>
+        <p class="kicker" style="font-size: 15px" id="c-kicker"></p>
+        <h1 id="c-h1"></h1>
+        <p class="lede" id="c-about"></p>
       </div>
-      <button class="btn-plain" type="button">Mark lesson complete</button>
+      <button class="btn" type="button" id="c-complete">Complete and continue</button>
     </div>
 
-    <a class="next-up" href="checkout.html?offer=series">
+    <section class="next-up" id="c-upsell" hidden>
       <span>
-        <span class="muted" style="display: block">Up next: Lesson 2 of 7</span>
-        <strong>Other People’s Opinions, Efforts, Money and Ideas</strong>
-        <span style="display: block; font-size: 15px; color: var(--text-2)">Lessons 2 to 7 open with the full series ($59, one-time) or the Vault ($299).</span>
+        <strong>Six more lessons in this seminar</strong>
+        <ol class="upsell-list"></ol>
+        <span style="display: block; font-size: 15px; color: var(--text-2)">Get the full series for $59 one-time, or the whole Vault for $299. They open in this same login.</span>
       </span>
-      <span class="btn">Unlock lesson 2</span>
-    </a>
+      <a class="btn" href="checkout.html?offer=series">Get the full series</a>
+    </section>
+
+    <section class="next-up" id="c-owned" hidden>
+      <span>
+        <strong>You own the full series</strong>
+        <span style="display: block; font-size: 15px; color: var(--text-2)">Carry on with lesson 2 in Being On a Mission for Success.</span>
+      </span>
+      <a class="btn" href="course.html?course=mission&amp;lesson=2">Go to lesson 2</a>
+    </section>
   </main>
 </div>
 </body>

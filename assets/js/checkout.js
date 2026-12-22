@@ -13,4 +13,11 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   radios.forEach(function (r) { r.addEventListener('change', sync); });
   sync();
+
+  // Mockup only: no payment is taken. Shows the member area as the buyer would see it.
+  document.getElementById('pay').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var r = document.querySelector('input[name="offer"]:checked');
+    location.href = 'library.html?member=' + (r ? r.value : 'series');
+  });
 });
