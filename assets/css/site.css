@@ -353,3 +353,6 @@ a.course-card:hover { border-color: var(--brass); color: var(--bone); }
 .login-card h1 { font-size: clamp(34px, 4vw, 46px); line-height: 1; }
 .login-card .btn { width: 100%; }
 .login-card .row { display: flex; justify-content: space-between; font-size: 14px; color: var(--text-3); }
+.about-bill h2 .line { display: block; }
+.about-bill { position: relative; isolation: isolate; overflow: hidden; }
+.about-bill::before { content: ""; position: absolute; z-index: -1; top: 50%; left: 50%; width: min(1100px, 120vw); aspect-ratio: 1; transform: translate(-58%, -50%); background: url("../img/rhino-bg.jpg") center / contain no-repeat; filter: invert(1) grayscale(1); mix-blend-mode: multiply; opacity: .09; pointer-events: none; }
