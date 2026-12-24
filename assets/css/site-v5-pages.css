@@ -1,0 +1,93 @@
+/* Version 5 look for checkout, login and the member area.
+   Loads after site.css and changes only colours, type and surfaces, so the
+   GoHighLevel structure underneath stays the same. */
+:root {
+  --ground: #000; --panel: #15100A; --bone: #fff; --text-2: #C9C4BA; --text-3: #A39E94;
+  --brass: #D6A32C; --brass-hi: #F0C557; --line: #6B5116; --line-strong: #7D6120; --ink-2: #A39E94;
+  --display: Poppins, 'Century Gothic', sans-serif; --serif: Poppins, 'Century Gothic', sans-serif;
+}
+.display, h1, h2 { font-weight: 400; text-transform: none; letter-spacing: -.045em; line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(38px, 4.6vw, 76px); }
+a { text-underline-offset: 4px; }
+.wordmark img, .app-header .wordmark img { width: clamp(180px, 16vw, 250px); }
+.skip-link:focus { background: #fff; color: #000; }
+
+/* Buttons */
+.btn { font-weight: 500; font-size: 18px; letter-spacing: 0; text-transform: none; border-radius: 6px; padding: 14px 26px; line-height: 1.4; }
+.btn:hover { background: #fff; border-color: #fff; color: #000; }
+
+/* Form boxes: gold like the homepage sign-up (checkout turns white below) */
+.card-form, .login-card { background: var(--brass); border: 0; border-radius: 8px; color: #000; box-shadow: 0 0 120px rgba(214, 163, 44, .28); }
+.card-form :is(h2, .field, .muted, .price), .login-card :is(h1, .field, .muted, .row, .row a) { color: #000 !important; }
+.card-form .field, .login-card .field { font-weight: 500; }
+.card-form .field input, .login-card .field input { background: #fff; color: #000; border: 2px solid #fff; border-radius: 6px; }
+.field input::placeholder { color: #6B675E; }
+.card-form input:focus, .login-card input:focus { outline: 0; border-color: #000; }
+.card-form .btn, .login-card .btn { background: #000; border-color: #000; color: #fff; }
+.card-form .btn:hover, .login-card .btn:hover { background: #fff; border-color: #fff; color: #000; }
+:is(.card-form, .login-card) :is(a, button):focus-visible { outline-color: #000; }
+.card-form h2 { font-weight: 500 !important; letter-spacing: -.03em !important; }
+
+/* Checkout */
+.card-form { background: #fff; box-shadow: none; }
+.card-form .field input { border: 1px solid #8C8779; }
+.card-form input:focus { border-color: #000; box-shadow: 0 0 0 1px #000; }
+.card-form .btn { background: var(--brass); border-color: var(--brass); color: #000; }
+.card-form .btn:hover { background: #000; border-color: #000; color: #fff; }
+.site-header { max-width: none; padding-inline: clamp(20px, 2.4vw, 44px); }
+.checkout { gap: 64px; padding-block: 48px 110px; }
+.checkout h1 { font-size: clamp(38px, 4.6vw, 72px) !important; }
+body:has(.checkout) { background: radial-gradient(46vw 420px at 12% 420px, rgba(158, 84, 40, .5), rgba(158, 84, 40, .16) 55%, transparent) no-repeat #000; }
+.choices legend { color: var(--text-2); }
+.choice { border: 1px solid rgba(255, 255, 255, .55); border-radius: 8px; padding: 26px; }
+.choice:has(input:checked) { border-color: var(--brass-hi); box-shadow: inset 0 0 0 1px var(--brass-hi); background: rgba(0, 0, 0, .35); }
+.choice { align-items: center; }
+.choice input { margin: 0; }
+.choice .name { font-weight: 400; letter-spacing: -.03em; font-size: 24px; }
+.choice .price { font-weight: 300; font-size: 56px; letter-spacing: -.06em; }
+.choice:has(input:checked) .price { color: var(--brass-hi); }
+.total { border-top: 1px solid #C9C4BA; }
+.total .price { font-weight: 400; font-size: 44px; letter-spacing: -.05em; }
+
+/* Login: the homepage stage */
+.app-header { border-bottom-color: #3A2C0C; padding-inline: clamp(20px, 2.4vw, 44px); }
+body:has(.login-main) { background: linear-gradient(#000 90px, rgba(0, 0, 0, .25) 210px, rgba(0, 0, 0, .1) 45%, #000 96%), url("../img/v5/stage-lights.jpg") 50% 80px / cover no-repeat #000; }
+body:has(.login-main) .app-header { border: 0; }
+.login-card { padding: clamp(26px, 3vw, 40px); width: min(470px, 100%); }
+.login-card h1 { font-weight: 500; font-size: clamp(30px, 3vw, 42px); line-height: 1.1; }
+
+/* Member area */
+.site-nav { font-size: 16px; }
+.avatar { background: var(--brass); color: #000; font-weight: 500; }
+.library-main { max-width: 1240px; padding-top: 64px; }
+.library-main h1 { font-size: clamp(38px, 4.6vw, 72px); line-height: 1.08; }
+.course-card { background: #000; border: 1px solid rgba(255, 255, 255, .4); border-radius: 8px; }
+a.course-card:hover { border-color: var(--brass-hi); }
+.course-card.is-soon img { filter: grayscale(1) brightness(.5); }
+.cc-body { padding: 22px 24px 24px; }
+.cc-body strong, .next-up strong { font-weight: 400; letter-spacing: -.03em; }
+.cc-body strong { font-size: 22px; }
+.progress { background: #3A2C0C; }
+.next-up { border: 1px solid var(--brass-hi); border-radius: 8px; background: radial-gradient(60% 130% at 85% 60%, rgba(158, 84, 40, .5), transparent) #000; }
+.next-up:hover { background: radial-gradient(60% 130% at 85% 60%, rgba(158, 84, 40, .5), transparent) #000; }
+.next-up strong { font-size: 26px; line-height: 1.25; margin-bottom: 6px; }
+
+/* Lesson page */
+.course-side { border-color: #3A2C0C; }
+.course-side h2 { font-size: 27px; line-height: 1.2; margin-bottom: 8px; }
+.lesson-nav { gap: 0; }
+.lesson-nav li { border-bottom: 1px solid #3A2C0C; }
+.lesson-nav a { padding: 15px 12px; border-radius: 0; }
+.lesson-nav a:hover { background: rgba(214, 163, 44, .14); }
+.lesson-nav a[aria-current="page"] { background: var(--brass); color: #000; border-radius: 8px; }
+.lesson-nav a[aria-current="page"] :is(.n, small) { color: #000; }
+.lesson-nav .n { font-weight: 400; font-size: 17px; color: var(--brass-hi); line-height: 1.25; }
+.player { border-radius: 8px; }
+.player-note { background: rgba(0, 0, 0, .85); }
+.lesson-head h1 { font-size: clamp(32px, 3.4vw, 54px); }
+.lesson-head .kicker { color: var(--brass-hi); }
+
+/* Mockup-only bar: neutral, so it never looks like part of the site */
+.mockbar { background: #E4E4E4; color: #000; }
+.mockbar button { border-color: #000; color: #000; }
+.mockbar button[aria-pressed="true"] { background: #000; color: #fff; }

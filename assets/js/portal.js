@@ -12,9 +12,9 @@
   ];
 
   var COURSES = {
-    start: { title: 'Start Here: Your Free Lesson', lessons: [0], img: 'assets/img/lesson-1-poster.jpg', blurb: 'Lesson 1 of Being On a Mission for Success, free.' },
-    mission: { title: 'Being On a Mission for Success', lessons: [0, 1, 2, 3, 4, 5, 6], img: 'assets/img/bill-teaching.jpg', blurb: 'The 1999 seminar in 7 short lessons.' },
-    blocks: { title: 'Basic Building Blocks: The Original Sessions', lessons: [], img: 'assets/img/bill-on-stage-1999.jpg', blurb: 'Being restored now. Opens in the Vault first.', soon: true }
+    start: { title: 'Start Here: Your Free Lesson', lessons: [0], img: 'assets/img/v5/lesson-1-frame.jpg', blurb: 'Lesson 1 of Being On a Mission for Success, free.' },
+    mission: { title: 'Being On a Mission for Success', lessons: [0, 1, 2, 3, 4, 5, 6], img: 'assets/img/v5/lesson-1-cover.jpg', blurb: 'The 1999 seminar in 7 short lessons.' },
+    blocks: { title: 'Basic Building Blocks: The Original Sessions', lessons: [], img: 'assets/img/v5/reel-V00006.jpg', blurb: 'Being restored now. Opens in the Vault first.', soon: true }
   };
 
   // Which courses each offer grants. Everyone who signs up gets the free offer first.
@@ -88,9 +88,9 @@
 
     var player = document.getElementById('c-player');
     if (num === 1) {
-      player.innerHTML = '<video controls preload="metadata" poster="assets/img/lesson-1-poster.jpg" src="assets/video/lesson-1.mp4"></video>';
+      player.innerHTML = '<video controls preload="metadata" poster="assets/img/v5/lesson-1-frame.jpg" src="assets/video/lesson-1.mp4"></video>';
     } else {
-      player.innerHTML = '<img src="assets/img/bill-teaching.jpg" alt=""><p class="player-note">Only lesson 1 plays in this mockup. In GoHighLevel each lesson has its own video.</p>';
+      player.innerHTML = '<img src="assets/img/v5/lesson-1-cover.jpg" alt=""><p class="player-note">Only lesson 1 plays in this mockup. In GoHighLevel each lesson has its own video.</p>';
     }
 
     document.getElementById('c-kicker').textContent = id === 'start' ? 'Free lesson' : 'Lesson ' + num + ' of 7';
